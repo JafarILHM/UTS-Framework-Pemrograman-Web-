@@ -15,7 +15,7 @@ use App\Http\Controllers\UtsController;
 */
 
 Route::get('/', function () {
-    return view('welcome');
+    return view('uts');
 });
 
 // Grup rute untuk halaman UTS

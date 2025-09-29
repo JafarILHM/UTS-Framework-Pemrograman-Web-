@@ -1,7 +1,5 @@
-{{-- Menggunakan layout utama dari layouts.app --}}
 @extends('layouts.app')
 
-{{-- Mendefinisikan konten untuk 'slot' content --}}
 @section('content')
     <h2>Halaman Utama UTS</h2>
     <p>Silakan pilih salah satu menu di bawah ini:</p>

@@ -17,12 +17,11 @@
     </header>
 
     <main>
-        {{-- Konten dari halaman spesifik akan dimasukkan di sini --}}
         @yield('content')
     </main>
 
     <footer>
-        <p>Footer Halaman &copy; 2025</p>
+        <p>UTS jafaruddin ilham &copy; 2025</p>
     </footer>
 
 </body>
