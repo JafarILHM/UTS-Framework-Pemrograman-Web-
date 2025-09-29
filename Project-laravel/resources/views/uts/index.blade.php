@@ -1,10 +1,20 @@
 @extends('layouts.app')
 
 @section('content')
-    <h2>Halaman Utama UTS</h2>
-    <p>Silakan pilih salah satu menu di bawah ini:</p>
-    <ul>
-        <li><a href="{{ route('uts.pemrograman-web') }}">Menu uts pemrograman web</a></li>
-        <li><a href="{{ route('uts.database') }}">Menu uts database</a></li>
-    </ul>
+    <div class="card shadow-sm">
+        <div class="card-header">
+            <h2>Halaman Utama UTS</h2>
+        </div>
+        <div class="card-body">
+            <p class="card-text">Silakan pilih salah satu menu di bawah ini untuk melihat detail:</p>
+            <div class="list-group">
+                <a href="{{ route('uts.pemrograman-web') }}" class="list-group-item list-group-item-action">
+                    Menu UTS Pemrograman Web
+                </a>
+                <a href="{{ route('uts.database') }}" class="list-group-item list-group-item-action">
+                    Menu UTS Database
+                </a>
+            </div>
+        </div>
+    </div>
 @endsection

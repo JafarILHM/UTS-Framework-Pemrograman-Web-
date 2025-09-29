@@ -4,25 +4,31 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Tugas UTS Pemrograman Web</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-T3c6CoIi6uLrA9TneNEoa7RxnatzjcDSCmG1MXxSR1GAsXEV/Dwwykc2MPK8M2HN" crossorigin="anonymous">
+
     <style>
-        body { font-family: sans-serif; margin: 0; }
-        header, footer { background-color: #f2f2f2; padding: 20px; text-align: center; }
-        main { padding: 40px; }
+        body { background-color: #f8f9fa; }
     </style>
 </head>
 <body>
 
     <header>
-        <h1>Header Halaman</h1>
+        <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+            <div class="container">
+                <a class="navbar-brand" href="{{ route('uts.index') }}">Project UTS</a>
+            </div>
+        </nav>
     </header>
 
-    <main>
+    <main class="container mt-5">
         @yield('content')
     </main>
 
-    <footer>
-        <p>UTS jafaruddin ilham &copy; 2025</p>
+    <footer class="text-center text-muted py-4 mt-5 bg-light">
+        <p>Footer Halaman &copy; 2025</p>
     </footer>
 
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js" integrity="sha384-C6RzsynM9kWDrMNeT87bh95OGNyZPhcTNXj1NW7RuBCsyN/o0jlpcV8Qyq46cDfL" crossorigin="anonymous"></script>
 </body>
 </html>

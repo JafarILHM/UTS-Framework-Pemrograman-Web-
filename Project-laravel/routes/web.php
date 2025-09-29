@@ -14,9 +14,7 @@ use App\Http\Controllers\UtsController;
 |
 */
 
-Route::get('/', function () {
-    return view('uts');
-});
+Route::get('/', [UtsController::class, 'index'])->name('home');
 
 // Grup rute untuk halaman UTS
 Route::get('/uts', [UtsController::class, 'index'])->name('uts.index');
