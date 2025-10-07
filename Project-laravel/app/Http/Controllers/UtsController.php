@@ -3,6 +3,7 @@
 namespace App\Http\Controllers;
 
 use Illuminate\Http\Request;
+use App\Models\Uts;
 
 class UtsController extends Controller
 {
@@ -27,6 +28,8 @@ class UtsController extends Controller
      */
     public function database()
     {
-        return view('uts.database');
+        $dataUts = Uts::all();
+
+        return view('uts.database', compact('dataUts'));
     }
 }
